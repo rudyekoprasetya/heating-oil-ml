@@ -1,4 +1,3 @@
-```markdown
 # Heating Oil API
 
 API untuk menjalankan model machine learning yang menghasilkan prediksi terkait harga atau kebutuhan heating oil. Layanan menerima data melalui HTTP, memvalidasi input, menjalankan inferensi model, lalu mengembalikan hasil dalam format JSON.
